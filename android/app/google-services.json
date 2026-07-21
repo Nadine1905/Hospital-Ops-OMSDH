@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "266318318129",
+    "project_id": "hospital-ops-mobile",
+    "storage_bucket": "hospital-ops-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:266318318129:android:9da4ac6b3da313f93b6310",
+        "android_client_info": {
+          "package_name": "com.example.hospital_ops_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "266318318129-1gdsv0rdjvkp5escdk0tk2umhq65m2vc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaFndICHelOLZqJs47MuD6SRUhoN-Md6M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "266318318129-1gdsv0rdjvkp5escdk0tk2umhq65m2vc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
