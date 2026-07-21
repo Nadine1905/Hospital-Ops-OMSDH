@@ -1,4 +1,4 @@
-# YAKAP Mobile
+# Hospital Ops Mobile
 
 A professional Flutter mobile application for patient tracking and claims monitoring at Oriental Mindoro Southern District Hospital.
 
